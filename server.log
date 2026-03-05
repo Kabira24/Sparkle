@@ -1,0 +1,7 @@
+
+💕 Dating App API running on http://localhost:3000
+
+✅ Database connected successfully!
+⚠️ Meta-data update for likes table: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF EXISTS liker_id from_user_id INT NOT NULL' at line 1
+✅ Database tables verified.
+
