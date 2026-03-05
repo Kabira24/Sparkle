@@ -18,7 +18,7 @@ import Standouts from "./pages/Standouts";
 import Chat from "./pages/Chat";
 
 // --- API Base URL ---
-const API = "http://localhost:3000/api";
+const API = "https://whysparkle.vercel.app/api";
 
 export default function App() {
   const [token, setToken] = useState(localStorage.getItem("token") || "");
