@@ -1,3 +1,4 @@
 node_modules/
 .env
 dating_app.db
+node_modules
